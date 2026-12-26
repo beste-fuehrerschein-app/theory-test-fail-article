@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://theoriepruefung-nicht-bestanden.surge.sh/sitemap.xml
+Sitemap: https://beste-fuehrerschein-app.github.io/theory-test-fail-article/sitemap.xml
