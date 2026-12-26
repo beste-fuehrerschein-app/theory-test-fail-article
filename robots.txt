@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theoriepruefung-nicht-bestanden.surge.sh/sitemap.xml
